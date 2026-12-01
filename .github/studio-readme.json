@@ -1,0 +1,17 @@
+{
+  "title": "ppanel-subscription-template",
+  "description": "Panghuli Studio fork · perfect-panel/subscription-template",
+  "navigation": {
+    "Overview": "#overview",
+    "Issues": "https://github.com/panghuli-studio/ppanel-subscription-template/issues",
+    "Support": "#support"
+  },
+  "private": false,
+  "badges": [
+    {
+      "label": "Upstream",
+      "image": "https://img.shields.io/badge/upstream-perfect--panel%2Fsubscription--template-8b5cf6?style=flat-square",
+      "url": "https://github.com/perfect-panel/subscription-template"
+    }
+  ]
+}
