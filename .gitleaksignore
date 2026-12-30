@@ -1,0 +1,2 @@
+# 2026-12-30: Fixed sequence in the Clash parser test fixture.
+be58c8f9ab337b060e9edc165cf4ef79d9c592a2:tests/clash_test.go:generic-api-key:35
